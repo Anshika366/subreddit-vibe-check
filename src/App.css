@@ -46,9 +46,7 @@ a {
   color: inherit;
 }
 
-/* =========================
-   HERO
-========================= */
+
 
 .hero {
   position: relative;
@@ -140,9 +138,6 @@ a {
   line-height: 1.65;
 }
 
-/* =========================
-   SEARCH
-========================= */
 
 .search-form {
   max-width: 790px;
@@ -211,9 +206,7 @@ a {
   transform: none;
 }
 
-/* =========================
-   DASHBOARD
-========================= */
+
 
 .dashboard {
   position: relative;
@@ -222,9 +215,7 @@ a {
   margin: -65px auto 0;
 }
 
-/* =========================
-   DEMO NOTICE
-========================= */
+
 
 .demo-banner {
   display: flex;
@@ -278,9 +269,7 @@ a {
   color: #a7463c;
 }
 
-/* =========================
-   STAT CARDS
-========================= */
+
 
 .stats-grid {
   display: grid;
@@ -412,9 +401,7 @@ a {
   letter-spacing: -0.5px;
 }
 
-/* =========================
-   SENTIMENT
-========================= */
+
 
 .sentiment-grid {
   display: grid;
@@ -469,9 +456,7 @@ a {
   background: #e47a73;
 }
 
-/* =========================
-   POSTS
-========================= */
+
 
 .post-count {
   padding: 7px 11px;
@@ -585,9 +570,7 @@ a {
   color: #ef5b33;
 }
 
-/* =========================
-   EMPTY STATE
-========================= */
+
 
 .empty-state {
   min-height: 250px;
@@ -632,9 +615,7 @@ a {
   animation: spin 0.7s linear infinite;
 }
 
-/* =========================
-   FOOTER
-========================= */
+
 
 footer {
   padding: 55px 20px;
@@ -663,9 +644,7 @@ footer span {
   }
 }
 
-/* =========================
-   RESPONSIVE
-========================= */
+
 
 @media (max-width: 900px) {
   .stats-grid {
